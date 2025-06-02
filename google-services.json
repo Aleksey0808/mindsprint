@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "463692021699",
+    "project_id": "mindsprint-eea0c",
+    "storage_bucket": "mindsprint-eea0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463692021699:android:65be21f6f60c383029c776",
+        "android_client_info": {
+          "package_name": "com.mindsprint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu94EK_rMECZal3GHbunVZGZ4h3B7sv3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
